@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Comunicación</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="nav-right">
+        <a href="#inicio">Portada</a>
+        <a href="#comunicacion">Concepto</a>
+        <a href="#tipos">Clasificación</a>
+        <a href="#evidencias">Trabajos</a>
+        <a href="#integrantes">Autor</a>
+        <a href="#final">Cierre</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>Comunicación en el Desarrollo de Software</h1>
+
+        <p>
+            SENA - ADSO<br>
+            Proyecto formativo de comunicación
+        </p>
+
+        <a href="#comunicacion" class="btn">Explorar</a>
+    </div>
+</section>
+
+<section class="container" id="comunicacion">
+
+    <h2 class="section-title">¿Qué es la comunicación?</h2>
+
+    <p class="text">
+        La comunicación es el proceso mediante el cual las personas intercambian información, ideas y emociones
+        a través de diferentes medios como el lenguaje verbal, escrito y no verbal. Este proceso es fundamental
+        porque permite la comprensión entre individuos y facilita la convivencia en cualquier entorno social o laboral.
+    </p>
+
+    <h2 class="section-title">Importancia</h2>
+
+    <p class="text">
+        La comunicación es esencial en el ámbito del desarrollo de software porque permite entender correctamente
+        los requerimientos, mejorar el trabajo en equipo y evitar errores en los proyectos. Una buena comunicación
+        garantiza procesos más eficientes y resultados de mayor calidad.
+    </p>
+
+     <h2 class="section-title">Objetivo</h2>
+
+    <p class="text">
+        El objetivo de la comunicación es lograr que un mensaje sea transmitido y comprendido de manera clara entre un emisor y un receptor, con la intención de generar entendimiento, intercambio de ideas o una acción específica.
+        A través de la comunicación se busca informar, expresar sentimientos, persuadir, coordinar actividades o resolver problemas, dependiendo del contexto en el que se utilice.
+        En el ámbito del desarrollo de software, el objetivo de la comunicación se centra en garantizar que todos los miembros del equipo comprendan correctamente los requerimientos, tareas y decisiones del proyecto, evitando errores, retrabajos y malentendidos.
+    </p>
+
+</section>
+
+<section class="container" id="tipos">
+
+    <h2 class="section-title">Tipos de comunicación</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Asertiva</h3>
+            <p>Expresa ideas con respeto, claridad y seguridad.</p>
+        </div>
+
+        <div class="card">
+            <h3>Agresiva</h3>
+            <p>Impone ideas sin considerar a los demás.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pasiva</h3>
+            <p>No expresa opiniones por miedo o inseguridad.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pasivo-agresiva</h3>
+            <p>Expresa inconformidad de forma indirecta.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="evidencias">
+    <h2 class="section-title">Evidencias</h2>
+
+    <div class="grid">
+
+        <!-- REINALDO -->
+        <div class="card">
+            <h2>Reinaldo Jose Picado</h2>
+
+             <p><strong>Cuento</strong></p>
+            <p>Actividad sobre un cuento con palabras claves.</p>
+            <a href="docs/cuento .pdf" target="_blank" class="btn">
+                Ver documento
+            </a>
+
+            <p><strong>Taller comunicación asertiva</strong></p>
+            <p>Actividad sobre tipos de comunicación.</p>
+            <a href="docs/Tipos_de_Comunicacion_new.docx.pdf" target="_blank" class="btn">
+                Ver documento
+            </a>
+
+            <p><strong>Funciones del lenguaje</strong></p>
+            <p>Trabajo sobre las funciones del lenguaje.</p>
+            <a href="docs/PresentacionKenia.pdf" target="_blank" class="btn">
+                Ver documento
+            </a>
+
+            <p><strong>Comunicación no verbal</strong></p>
+            <p>Actividad de gestos, postura y expresión corporal.</p>
+            <a href="docs/Justificaciones_Proxemia_El_Abuelo.docx.pdf" target="_blank" class="btn">
+                Ver documento
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="final">
+
+    <h2 class="section-title">Reflexión final</h2>
+
+   <div class="card reflection">
+
+    <h2>Reinaldo Jose Picado</h2>
+
+    <p class="preview">
+        Durante el desarrollo de esta actividad comprendí la importancia de la comunicación en la vida cotidiana y en el ámbito del desarrollo de software...
+    </p>
+
+    <div class="contenido-reflexion">
+
+        <p>
+            Aprendí que comunicarse no es solo hablar, sino también saber escuchar, expresar ideas con claridad y adaptarse a diferentes situaciones para evitar malentendidos. También entendí los diferentes tipos de comunicación, como la asertiva, la agresiva, la pasiva y la pasivo-agresiva, y cómo cada una influye en la forma en que nos relacionamos con otras personas. De todas, la comunicación asertiva es la más adecuada, ya que permite expresar opiniones de manera respetuosa y efectiva. Además, reconozco que una buena comunicación en los equipos de trabajo es fundamental para cumplir objetivos, mejorar la organización y resolver problemas de forma más eficiente. Este aprendizaje es importante para mi formación como aprendiz del SENA, ya que me ayudará tanto en el trabajo en equipo como en mi futuro profesional.
+        </p>
+
+    </div>
+
+    <button class="btn-reflexion" onclick="toggle(this)">
+        Leer reflexión completa
+    </button>
+
+</div>
+
+</section>
+
+<script>
+function toggle(btn){
+    const card = btn.closest(".card");
+    card.classList.toggle("active");
+    btn.textContent = card.classList.contains("active")
+        ? "Ver menos"
+        : "Leer reflexión completa";
+}
+</script>
+
+</body>
+</html>
